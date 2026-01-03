@@ -1,0 +1,12 @@
+likho bhai greeting = "hello";
+digit bhai age = 25;
+dikhao bhai greeting;
+dikhao bhai age;
+
+digit bhai x = 10;
+digit bhai y = 20;
+digit bhai sum = x + y;
+dikhao bhai sum;
+
+likho bhai name = "Kiro";
+dikhao bhai name;

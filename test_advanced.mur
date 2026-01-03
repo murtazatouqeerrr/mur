@@ -1,0 +1,84 @@
+// Arrays
+likho bhai arr = [1, 2, 3, 4, 5];
+dikhao bhai arr;
+dikhao bhai arr[0];
+dikhao bhai arr[2];
+
+// Objects
+likho bhai person = {name: "Kiro", age: 25, city: "Delhi"};
+dikhao bhai person;
+dikhao bhai person.name;
+dikhao bhai person.age;
+
+// String concatenation
+likho bhai greeting = "Hello" + " " + "World";
+dikhao bhai greeting;
+
+// Math functions
+dikhao bhai sqrt(16);
+dikhao bhai pow(2, 3);
+dikhao bhai abs(-10);
+
+// Length function
+dikhao bhai lambi(arr);
+dikhao bhai lambi(greeting);
+
+// Hindi keywords - if/else
+digit bhai x = 10;
+agar (x > 5) {
+    dikhao bhai "x is greater than 5";
+} warna {
+    dikhao bhai "x is not greater than 5";
+}
+
+// Hindi keywords - while loop
+digit bhai i = 0;
+jab tak (i < 3) {
+    dikhao bhai i;
+    i = i + 1;
+}
+
+// Hindi keywords - for loop
+ke liye (digit bhai j = 0; j < 3; j = j + 1) {
+    dikhao bhai j;
+}
+
+// Break and continue
+ke liye (digit bhai k = 0; k < 5; k = k + 1) {
+    agar (k == 2) {
+        continue;
+    }
+    agar (k == 4) {
+        break;
+    }
+    dikhao bhai k;
+}
+
+// Switch statement
+digit bhai day = 2;
+switch (day) {
+    case 1:
+        dikhao bhai "Monday";
+        break;
+    case 2:
+        dikhao bhai "Tuesday";
+        break;
+    case 3:
+        dikhao bhai "Wednesday";
+        break;
+    default:
+        dikhao bhai "Other day";
+}
+
+// Try/catch
+try {
+    digit bhai result = 10 / 0;
+} catch (err) {
+    dikhao bhai "Error caught";
+}
+
+// Function with Hindi keyword
+kaam add(a, b) {
+    wapas a + b;
+}
+dikhao bhai add(5, 3);

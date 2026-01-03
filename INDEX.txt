@@ -1,0 +1,263 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                                                                            ║
+║                    MURTAZA - Complete File Index                          ║
+║                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+📍 START HERE
+=============
+1. START_HERE.txt          ⭐ Read this first! (5 minutes)
+2. PROJECT_SUMMARY.txt     Overview of the complete project
+3. QUICK_START.txt         Quick reference guide
+
+📚 DOCUMENTATION
+================
+1. README.md               Complete language reference (MUST READ)
+2. INSTALLATION.md         Setup and installation guide
+3. FILES_GUIDE.md          Description of all files
+4. EXECUTABLE_SETUP.md     How to create standalone EXE
+5. INDEX.txt               This file
+
+🚀 EXECUTABLE FILES (USE THESE!)
+================================
+1. murtaza.bat             ⭐ Main executable (Windows batch file)
+2. murtaza.ps1             PowerShell alternative
+3. murtaza_main.py         Python entry point
+4. setup_exe.py            Create standalone EXE with PyInstaller
+
+🔧 LANGUAGE IMPLEMENTATION
+==========================
+1. lexer.py                Tokenizer (converts code to tokens)
+2. parser.py               Parser (builds abstract syntax tree)
+3. interpreter.py          Interpreter (executes the AST)
+
+🧪 TEST FILES
+=============
+1. test.mur                Basic test file (run: murtaza test.mur)
+2. test_advanced.mur       Advanced features test
+3. test.py                 Python test suite (for development)
+
+📋 QUICK REFERENCE
+==================
+
+USAGE:
+  murtaza filename.mur
+
+EXAMPLES:
+  murtaza hello.mur
+  murtaza test.mur
+  murtaza C:\path\to\file.mur
+
+LANGUAGE KEYWORDS:
+  likho bhai      - String variable
+  digit bhai      - Integer variable
+  dikhao bhai     - Print
+  sunao bhai      - Input
+  agar/warna      - if/else
+  jab tak         - while loop
+  ke liye         - for loop
+  kaam            - function
+  wapas           - return
+  break           - break loop
+  continue        - continue loop
+
+BUILT-IN FUNCTIONS:
+  sqrt(x)         - Square root
+  pow(x, y)       - Power
+  abs(x)          - Absolute value
+  lambi(x)        - Length
+  jodo(...)       - Sum
+  guna(...)       - Multiply
+
+================================================================================
+
+READING ORDER
+=============
+
+For Quick Start (15 minutes):
+  1. START_HERE.txt
+  2. QUICK_START.txt
+  3. Run: murtaza test.mur
+
+For Complete Understanding (1 hour):
+  1. START_HERE.txt
+  2. README.md
+  3. INSTALLATION.md
+  4. Run: murtaza test.mur and test_advanced.mur
+
+For Advanced Users:
+  1. README.md (complete reference)
+  2. FILES_GUIDE.md (file descriptions)
+  3. EXECUTABLE_SETUP.md (create standalone EXE)
+  4. Review: lexer.py, parser.py, interpreter.py
+
+================================================================================
+
+TROUBLESHOOTING
+===============
+
+Problem: "murtaza is not recognized"
+Solution: 
+  - Make sure you're in: C:\Users\lenovo\OneDrive\Desktop\pro
+  - Or use full path: C:\Users\lenovo\OneDrive\Desktop\pro\murtaza hello.mur
+
+Problem: "python3 not found"
+Solution:
+  - Install Python 3 from python.org
+  - Check "Add Python to PATH" during installation
+  - Restart Command Prompt
+
+Problem: "File not found"
+Solution:
+  - Make sure .mur file exists in current directory
+  - Use full path: murtaza C:\path\to\file.mur
+
+For more help: Read INSTALLATION.md
+
+================================================================================
+
+FILE DESCRIPTIONS
+=================
+
+START_HERE.txt
+  Quick start guide with 3-step setup
+  Read this first!
+
+PROJECT_SUMMARY.txt
+  Complete project overview
+  Features, files, and next steps
+
+README.md
+  Complete language reference
+  All features with examples
+  MUST READ for language details
+
+INSTALLATION.md
+  Step-by-step setup instructions
+  3 different setup options
+  Troubleshooting guide
+
+QUICK_START.txt
+  Quick reference guide
+  Basic usage examples
+  Common issues
+
+FILES_GUIDE.md
+  Description of all project files
+  What each file does
+  File organization
+
+EXECUTABLE_SETUP.md
+  How to create standalone EXE
+  PyInstaller instructions
+  Advanced setup
+
+INDEX.txt (This File)
+  Complete file index
+  Quick reference
+  Reading order
+
+murtaza.bat
+  Main executable (Windows batch file)
+  Ready to use immediately
+  Usage: murtaza filename.mur
+
+murtaza.ps1
+  PowerShell script alternative
+  Usage: .\murtaza.ps1 filename.mur
+
+murtaza_main.py
+  Python entry point
+  Used by batch and PowerShell scripts
+  Can run directly: python3 murtaza_main.py filename.mur
+
+setup_exe.py
+  Creates standalone EXE file
+  Requires PyInstaller
+  Run: python setup_exe.py
+
+lexer.py
+  Tokenizer for .mur language
+  Converts source code to tokens
+  Internal implementation
+
+parser.py
+  Parser for .mur language
+  Builds abstract syntax tree
+  Internal implementation
+
+interpreter.py
+  Interpreter for .mur language
+  Executes the AST
+  Internal implementation
+
+test.mur
+  Basic test file
+  Tests: variables, arrays, objects, functions
+  Run: murtaza test.mur
+
+test_advanced.mur
+  Advanced features test
+  Tests: all language features
+  Run: murtaza test_advanced.mur
+
+test.py
+  Python test suite
+  For development and testing
+  Run: python3 test.py
+
+================================================================================
+
+QUICK COMMANDS
+==============
+
+Run basic test:
+  murtaza test.mur
+
+Run advanced test:
+  murtaza test_advanced.mur
+
+Create standalone EXE:
+  python setup_exe.py
+
+Run Python tests:
+  python3 test.py
+
+Run with full path:
+  C:\Users\lenovo\OneDrive\Desktop\pro\murtaza hello.mur
+
+================================================================================
+
+NEXT STEPS
+==========
+
+1. Read START_HERE.txt (5 minutes)
+2. Read README.md (15 minutes)
+3. Run: murtaza test.mur
+4. Create your own .mur programs!
+
+================================================================================
+
+SUPPORT
+=======
+
+Documentation:
+  - START_HERE.txt
+  - README.md
+  - INSTALLATION.md
+  - QUICK_START.txt
+
+Examples:
+  - test.mur
+  - test_advanced.mur
+
+For issues:
+  1. Check README.md for language features
+  2. Check INSTALLATION.md for setup help
+  3. Review test files for examples
+
+================================================================================
+
+Happy Coding with Murtaza! 🚀
+
+Questions? Read the documentation files!

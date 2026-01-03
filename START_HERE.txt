@@ -1,0 +1,158 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                                                                            ║
+║                    🚀 MURTAZA - .MUR Language Compiler 🚀                 ║
+║                                                                            ║
+║                          START HERE - READ THIS FIRST                      ║
+║                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+WHAT IS MURTAZA?
+================
+Murtaza is a compiler/interpreter for the .MUR programming language.
+It's a Hindi-inspired language that lets you write code with keywords like:
+  - likho bhai (declare string variable)
+  - digit bhai (declare integer variable)
+  - dikhao bhai (print)
+  - agar/warna (if/else)
+  - kaam (function)
+
+NO MORE: python mur.py hello.mur
+YES NOW: murtaza hello.mur
+
+================================================================================
+
+QUICK START (3 STEPS)
+=====================
+
+STEP 1: Create a file called "hello.mur" with this content:
+────────────────────────────────────────────────────────────
+likho bhai greeting = "Namaste";
+dikhao bhai greeting;
+────────────────────────────────────────────────────────────
+
+STEP 2: Open Command Prompt and go to this folder:
+────────────────────────────────────────────────────────────
+cd C:\Users\lenovo\OneDrive\Desktop\pro
+────────────────────────────────────────────────────────────
+
+STEP 3: Run it:
+────────────────────────────────────────────────────────────
+murtaza hello.mur
+────────────────────────────────────────────────────────────
+
+OUTPUT:
+────────────────────────────────────────────────────────────
+Namaste
+────────────────────────────────────────────────────────────
+
+================================================================================
+
+WHAT YOU GET
+============
+
+✅ murtaza.bat          - Main executable (ready to use!)
+✅ README.md            - Complete language documentation
+✅ INSTALLATION.md      - Detailed setup guide
+✅ QUICK_START.txt      - Quick reference
+✅ FILES_GUIDE.md       - File descriptions
+✅ test.mur             - Example programs
+✅ test_advanced.mur    - Advanced examples
+
+================================================================================
+
+USAGE EXAMPLES
+==============
+
+Basic:
+  murtaza hello.mur
+
+With path:
+  murtaza C:\Users\lenovo\Desktop\myprogram.mur
+
+Test files:
+  murtaza test.mur
+  murtaza test_advanced.mur
+
+================================================================================
+
+LANGUAGE FEATURES
+=================
+
+Variables:
+  likho bhai name = "Kiro";
+  digit bhai age = 25;
+
+Print:
+  dikhao bhai "Hello World";
+
+Arrays:
+  likho bhai arr = [1, 2, 3];
+  dikhao bhai arr[0];
+
+Objects:
+  likho bhai person = {name: "Kiro", age: 25};
+  dikhao bhai person.name;
+
+Functions:
+  kaam add(a, b) {
+      wapas a + b;
+  }
+
+Control Flow:
+  agar (x > 5) { dikhao bhai "yes"; } warna { dikhao bhai "no"; }
+  jab tak (i < 10) { i = i + 1; }
+  ke liye (digit bhai i = 0; i < 5; i = i + 1) { }
+
+================================================================================
+
+TROUBLESHOOTING
+===============
+
+Q: "murtaza is not recognized"
+A: Make sure you're in the correct directory:
+   cd C:\Users\lenovo\OneDrive\Desktop\pro
+
+Q: "python not found"
+A: Install Python 3 from python.org
+   Make sure to check "Add Python to PATH"
+
+Q: "File not found"
+A: Make sure the .mur file exists in the current directory
+   Use full path if needed: murtaza C:\path\to\file.mur
+
+================================================================================
+
+NEXT STEPS
+==========
+
+1. Read QUICK_START.txt (2 minutes)
+2. Read README.md (15 minutes)
+3. Run test files: murtaza test.mur
+4. Create your own programs!
+
+================================================================================
+
+DOCUMENTATION FILES
+===================
+
+README.md           - Complete language reference (READ THIS!)
+INSTALLATION.md     - Setup instructions
+QUICK_START.txt     - Quick reference guide
+FILES_GUIDE.md      - File descriptions
+EXECUTABLE_SETUP.md - How to create standalone EXE
+
+================================================================================
+
+SUPPORT
+=======
+
+For issues:
+1. Check README.md for language features
+2. Check INSTALLATION.md for setup help
+3. Review test files for examples
+
+================================================================================
+
+Happy Coding with Murtaza! 🚀
+
+Questions? Read the documentation files!

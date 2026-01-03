@@ -1,0 +1,107 @@
+================================================================================
+                    MURTAZA - .MUR Language Compiler
+================================================================================
+
+QUICK START (Windows)
+=====================
+
+1. Open Command Prompt
+2. Navigate to this folder:
+   cd C:\Users\lenovo\OneDrive\Desktop\pro
+
+3. Create a file called hello.mur with this content:
+   likho bhai greeting = "Namaste";
+   dikhao bhai greeting;
+
+4. Run it:
+   murtaza hello.mur
+
+5. Output:
+   Namaste
+
+================================================================================
+
+USAGE
+=====
+
+Basic syntax:
+  murtaza <filename.mur>
+
+Examples:
+  murtaza hello.mur
+  murtaza test.mur
+  murtaza test_advanced.mur
+
+================================================================================
+
+WHAT'S INCLUDED
+===============
+
+murtaza.bat          - Main executable (Windows batch file)
+murtaza_main.py      - Python entry point
+lexer.py             - Tokenizer
+parser.py            - Parser
+interpreter.py       - Interpreter
+README.md            - Complete language documentation
+INSTALLATION.md      - Detailed setup guide
+test.mur             - Basic test file
+test_advanced.mur    - Advanced features test
+
+================================================================================
+
+LANGUAGE FEATURES
+=================
+
+Variables:
+  likho bhai name = "value";      // String
+  digit bhai age = 25;             // Integer
+
+Print:
+  dikhao bhai variable;
+
+Input:
+  sunao bhai name;
+
+Arrays:
+  likho bhai arr = [1, 2, 3];
+  dikhao bhai arr[0];
+
+Objects:
+  likho bhai obj = {name: "Kiro", age: 25};
+  dikhao bhai obj.name;
+
+Functions:
+  kaam add(a, b) {
+      wapas a + b;
+  }
+
+Control Flow:
+  agar (condition) { } warna { }    // if/else
+  jab tak (condition) { }            // while
+  ke liye (init; cond; update) { }   // for
+  break;                             // break
+  continue;                          // continue
+
+================================================================================
+
+TROUBLESHOOTING
+===============
+
+Q: "murtaza is not recognized"
+A: Make sure you're in the correct directory or use full path
+
+Q: "python3 not found"
+A: Install Python 3 from python.org and add to PATH
+
+Q: "File not found"
+A: Make sure the .mur file exists in the current directory
+
+================================================================================
+
+FOR MORE INFORMATION
+====================
+
+Read README.md for complete language documentation
+Read INSTALLATION.md for detailed setup instructions
+
+Happy Coding! 🚀
